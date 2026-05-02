@@ -1,4 +1,4 @@
-# agri_me (Stellar Soroban Rewrite)
+# agri_me 
 
 This repository contains a minimal Soroban + Next.js implementation for agricultural records.
 
